@@ -4,7 +4,8 @@
 2. Dac Thanh Chuong Ho
 3. Jack Hyland
 4. Rafael Yaputra
-In this report, we discuss about the required elements to create the wiki document for the **Battle Ship** game.
+
+* In this report, we discuss about the required elements to create the wiki document for the **Battle Ship** game.
 
 ## Overview of Gameplay
 Starting from the World Wide I, Battle Ship is a strategy guessing game for two players. Each player has a fleet of ships, and the main goal to win is to destroy all the ships of the opponent.
@@ -30,8 +31,7 @@ Orange - 2 tiles - destroyer
 * Menu - select options such as options, play or exit
 * In-game - contains a 10x10 grid where you can place your battleships, shows score and notifies you if you have hit or downed a battleship
 * Options - has options for game volume 
-
-Closing credits - displays people who contributed, university and other closing details. 
+* Closing credits - displays people who contributed, university and other closing details. 
 ## Gameplay
 In battleship, players alternate turns making moves. Each move consists of a player deciding which coordinates on their opponent’s grid to fire upon. After a player decides this, their opponent/the game will tell them if they hit one of their opponent’s ships, or if they have missed. Once a coordinate on the grid has been hit, it cannot be hit again. Players can only fire on their own grid, and not their opponent’s. Each ship can only be hit a certain number of times before it is sunk. After a ship is sunk, the player who owns that ship must announce which of their ships has been sunk. The game continues until one player has no more ships left, in which case their opponent is the winner.
 ## Assets
