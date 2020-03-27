@@ -42,6 +42,7 @@ In battleship, players alternate turns making moves. Each move consists of a pla
 ![](https://cdn.clipart.email/ba7dcfa24126506c0fc1625ed0606140_13-best-battle-ship-images-on-pinterest-archery-art-pop-and-_735-541.jpeg)
 
 * Images of the grid (10 x 10)
+
 ![](https://i.stack.imgur.com/Zvk7D.jpg)
 
 * Background of the ocean
