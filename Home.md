@@ -34,20 +34,20 @@ In battleship, players alternate turns making moves. Each move consists of a pla
 ## Assets
 (List (no need for graphics in this basic document) what assets, in this case images and audio files are needed.)
 Images
-Images of the ships
+*Images of the ships
 ![](https://cdn.clipart.email/ba7dcfa24126506c0fc1625ed0606140_13-best-battle-ship-images-on-pinterest-archery-art-pop-and-_735-541.jpeg)
 
-Images of the grid (10 x 10)
+*Images of the grid (10 x 10)
 ![](https://i.stack.imgur.com/Zvk7D.jpg)
 
-Background of the ocean
+*Background of the ocean
 ![](https://papers.co/wallpaper/papers.co-vn74-wave-dark-ocean-sea-blue-pattern-33-iphone6-wallpaper.jpg)
 
 Audio 
-Player wins
-Player loses
-Player shoots
-Player hits a boat
-Player misses
-Player destroys a boat completely 
-Background music for the game
+*Player wins
+*Player loses
+*Player shoots
+*Player hits a boat
+*Player misses
+*Player destroys a boat completely 
+*Background music for the game
