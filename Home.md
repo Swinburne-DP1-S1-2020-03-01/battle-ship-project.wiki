@@ -50,4 +50,4 @@ Player shoots
 Player hits a boat
 Player misses
 Player destroys a boat completely 
-Backg
+Background music for the game
