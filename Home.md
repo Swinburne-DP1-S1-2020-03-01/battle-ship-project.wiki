@@ -1,12 +1,12 @@
 # Welcome to the battle-ship-project wiki!
-## Team and Title Details (Chuong)
+## Team and Title Details
 1. Lachlan McCaskill 
 2. Dac Thanh Chuong Ho
 3. Jack Hyland
 4. Rafael Yaputra
 In this report, we discuss about the required elements to create the wiki document for the **Battle Ship** game.
 
-## Overview of Gameplay (Chuong)
+## Overview of Gameplay
 Starting from the World Wide I, Battle Ship is a strategy guessing game for two players. Each player has a fleet of ships, and the main goal to win is to destroy all the ships of the opponent.
 The game has expanded its target platform to electronics version, videos games (XBox, Nintendo) and smart device applications (phones and tablets) and even movies.
 Visual style: The game is based on a rectangular grid which represents an ocean where each player holds one side of the board. The cells will be marked when chosen.
@@ -35,10 +35,13 @@ In battleship, players alternate turns making moves. Each move consists of a pla
 (List (no need for graphics in this basic document) what assets, in this case images and audio files are needed.)
 Images
 Images of the ships
+![](https://cdn.clipart.email/ba7dcfa24126506c0fc1625ed0606140_13-best-battle-ship-images-on-pinterest-archery-art-pop-and-_735-541.jpeg)
 
 Images of the grid (10 x 10)
+![](https://i.stack.imgur.com/Zvk7D.jpg)
 
 Background of the ocean
+![](https://papers.co/wallpaper/papers.co-vn74-wave-dark-ocean-sea-blue-pattern-33-iphone6-wallpaper.jpg)
 
 Audio 
 Player wins
