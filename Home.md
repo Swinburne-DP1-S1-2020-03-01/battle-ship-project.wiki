@@ -8,9 +8,12 @@ In this report, we discuss about the required elements to create the wiki docume
 
 ## Overview of Gameplay
 Starting from the World Wide I, Battle Ship is a strategy guessing game for two players. Each player has a fleet of ships, and the main goal to win is to destroy all the ships of the opponent.
+
 The game has expanded its target platform to electronics version, videos games (XBox, Nintendo) and smart device applications (phones and tablets) and even movies.
-Visual style: The game is based on a rectangular grid which represents an ocean where each player holds one side of the board. The cells will be marked when chosen.
-Audio style:  While there is a sound theme throughout the game, there are distinct sounds to indicate and distinguish whether the shots hit or miss to notice the player immediately.
+
+**Visual style**: The game is based on a rectangular grid which represents an ocean where each player holds one side of the board. The cells will be marked when chosen.
+
+**Audio style**:  While there is a sound theme throughout the game, there are distinct sounds to indicate and distinguish whether the shots hit or miss to notice the player immediately.
 
 ## Game Screens and flow
 The game design and flow of the game battleship, is the same as its original predecessor of the board game battleship. This includes a 10x10 board battle screen with 5 different ships that are laid out on the board for each player. The game design also includes an intro screen to greet the user, an options menu for sound, an display screen for score and if you won or lost and closing credits. 
