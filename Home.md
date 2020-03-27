@@ -30,7 +30,6 @@ Orange - 2 tiles - destroyer
 
 Closing credits - displays people who contributed, university and other closing details. 
 ## Gameplay
-(Describe the mechanic or rules of the game. For example, what is the result of a player move, what is a legal move, and so on.)
 In battleship, players alternate turns making moves. Each move consists of a player deciding which coordinates on their opponent’s grid to fire upon. After a player decides this, their opponent/the game will tell them if they hit one of their opponent’s ships, or if they have missed. Once a coordinate on the grid has been hit, it cannot be hit again. Players can only fire on their own grid, and not their opponent’s. Each ship can only be hit a certain number of times before it is sunk. After a ship is sunk, the player who owns that ship must announce which of their ships has been sunk. The game continues until one player has no more ships left, in which case their opponent is the winner.
 ## Assets
 (List (no need for graphics in this basic document) what assets, in this case images and audio files are needed.)
