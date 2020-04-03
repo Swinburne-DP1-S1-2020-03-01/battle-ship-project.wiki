@@ -1,8 +1,8 @@
 # Project Details
 ## File structure
 src
-- 
--
+- DeploymentController.vb - controls the players actions during the deployment phase.
+- DiscoveryController - The battle phase is handled by the DiscoveryController.
 -
 ** Files not used **
 -
