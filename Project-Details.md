@@ -22,17 +22,17 @@ model
 *Files not used*
 - maven_pro_regular.ttf *not used*
 - siren.wav *missing*
-- fdFile.png
-- fdFolder.png
-- FileDialog_active.png
-- FileDialog_background.png
-- FileDialog_inactive.png
-- FileDialog_Scroll.png
-- FileDialog_ScrollSamll.png
-- Swinburne.jpg
-- SwinGameAny.png
-- SwingameStart.wav
-- startup.txt
+- fdFile.png *not used*
+- fdFolder.png *not used*
+- FileDialog_active.png *not used*
+- FileDialog_background.png *not used*
+- FileDialog_inactive.png *not used*
+- FileDialog_Scroll.png *not used*
+- FileDialog_ScrollSamll.png *not used*
+- Swinburne.jpg *not used*
+- SwinGameAny.png *not used*
+- SwingameStart.wav *not used*
+- startup.txt *not used*
 
 ## Provided Documentation
 There are no charts, UML diagrams or word/pdf files provided with the code base as it is. The only "documentation" provided comes in the form of short summary comments in the code. 
