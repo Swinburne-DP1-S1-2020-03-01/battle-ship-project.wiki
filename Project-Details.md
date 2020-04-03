@@ -6,6 +6,7 @@ src
 - EndingGameControllervb - is responsible for managing the interactions at the end of a game.
 - GameController.vb - responsible for controlling the game, managing user input, and displaying the current state of the game.
 - GameLogic.vb - responsible for the default game loop
+
 model
 - Tile.vb
 
