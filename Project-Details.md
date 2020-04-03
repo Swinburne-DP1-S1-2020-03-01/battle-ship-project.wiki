@@ -2,8 +2,9 @@
 ## File structure
 src
 - DeploymentController.vb - controls the players actions during the deployment phase.
-- DiscoveryController - The battle phase is handled by the DiscoveryController.
--
+- DiscoveryController - Handles the battle phase
+- EndingGameControllervb - is responsible for managing the interactions at the end of a game.
+- GameController.vb - responsible for controlling the game, managing user input, and displaying the current state of the game.
 ** Files not used **
 -
 -
