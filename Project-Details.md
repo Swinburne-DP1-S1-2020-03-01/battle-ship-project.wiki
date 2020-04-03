@@ -17,7 +17,22 @@ src
 - UtilityFunctions.vb: Miscellaneous utility functions to be used across the whole project.
 
 model
-- Tile.vb
+- Tile.vb - knows its location on the grid, if it is a ship and if it has been shot before
+- TileView.vb - The values that are visable for a given tile.
+- ShipName.vb - The names of all of the ships in the game
+- Ship.vb - contains all the details for a ship
+- SeaGridAdapter.vb - Code to display sea tiles instead of ship tiles
+- SeaGrid.vb - The grid on which ships are placed
+- ResultOfAttack.vb - the result of an attack as an enumerator
+- Player.vb - code for the player
+- ISeaGrid.vb - read only interface for grid
+- Direction.vb - enumerator for the direction of ships
+- BattleShipsGame.vb - code for the game
+- AttackResult.vb - code to resolve an attack
+- AIPlayer.bn - Computer controlled player, inherits from player.vb
+- AIOption.vb - enumerator for the choice of difficulty for AI
+- AIMediumPlayer.vb - Medium AI Behaviour
+- AIHardPlayer.vb - Hard AI Behaviour
 
 *Files not used*
 - maven_pro_regular.ttf *not used*
