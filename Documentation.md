@@ -1,0 +1,2 @@
+# Provided Documentation
+There are no charts, UML diagrams or word/pdf files provided with the code base as it is. The only "documentation" provided comes in the form of short summary comments in the code. 
