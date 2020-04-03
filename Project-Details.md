@@ -15,6 +15,7 @@ src
 - HighScoreState.vb: Manage high scores of users. These include loading, updating, displaying and saving.
 - MenuController.vb: Manage user interaction and screen drawing of different menus in the game (main menu, game menu and settings menu).
 - UtilityFunctions.vb: Miscellaneous utility functions to be used across the whole project.
+
 model
 - Tile.vb
 
