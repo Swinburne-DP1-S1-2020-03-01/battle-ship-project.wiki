@@ -72,6 +72,7 @@ Example: const int SCORES_LEFT = 172;
 * We are using Code Converter C# to/from VB.Net. It is a Roslyn based extension that is able to be installed in Visual Studio. It is free and fast, which makes it beneficial for this task.
 
 # Extension Ideas
-*
+* Adding new functionality to play music when the game is running
+* dyanmically change the music when one player is about to win/lose
 
 ## New features
