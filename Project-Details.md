@@ -90,6 +90,51 @@ if ((val1 > val2) && (val1 > val3))
     // Take appropriate action.
 }
 ```
+### Commenting Conventions
+* Place the comment on a separate line, not at the end of a line of code.
+* Begin comment text with an uppercase letter.
+* End comment text with a period.
+* Insert one space between the comment delimiter (//) and the comment text, as shown in the following example.
+```
+// The following declaration creates a query. It does not run
+// the query.
+```
+
+### Language Guidelines
+#### String Data Type
+- Use **string interpolation** to concantenate short strings, as shown in the following code.
+```
+string displayName = $"{nameList[n].LastName}, {nameList[n].FirstName}";
+```
+- To append strings in loops, especially when you are working with large amounts of text, use a StringBuilder object.
+```
+var phrase = "lalalalalalalalalalalalalalalalalalalalalalalalalalalalalala";
+var manyPhrases = new StringBuilder();
+for (var i = 0; i < 10000; i++)
+{
+    manyPhrases.Append(phrase);
+}
+//Console.WriteLine("tra" + manyPhrases);
+```
+#### Implicitly Typed Local Variables
+- Use implicit typing for local variables when the type of the variable is obvious from the right side of the assignment, or when the precise type is not important.
+- Do not use var when the type is not apparent from the right side of the assignment.
+- Do not rely on the variable name to specify the type of the variable. It might not be correct.
+- Avoid the use of var in place of dynamic.
+- Use implicit typing to determine the type of the loop variable in for loops.
+```
+var phrase = "lalalalalalalalalalalalalalalalalalalalalalalalalalalalalala";
+var manyPhrases = new StringBuilder();
+for (var i = 0; i < 10000; i++)
+{
+    manyPhrases.Append(phrase);
+}
+//Console.WriteLine("tra" + manyPhrases);
+```
+- Do not use implicit typing to determine the type of the loop variable in foreach loops.
+
+The following example uses explicit typing in a foreach statement.
+
 ## Tool to Convert VB.Net to C#
 * We are using Code Converter C# to/from VB.Net. It is a Roslyn based extension that is able to be installed in Visual Studio. It is free and fast, which makes it beneficial for this task.
 
