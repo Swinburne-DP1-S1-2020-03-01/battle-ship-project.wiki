@@ -55,7 +55,8 @@ There are no charts, UML diagrams or word/pdf files provided with the code base 
 Most of the main .vb files provided have a summary at the top of each file which tells you what the file's purpose is, however some files are missing this key description.
 
 ## Functional issues 
-
+## Bugs
+* When setting up the ships that you are using, the area you select with your mouse does not click where it is supposed to
 ## Coding standards
 * All methods are PascalCase
 Example: public static void HandleDiscoveryInput();
