@@ -57,6 +57,7 @@ Most of the main .vb files provided have a summary at the top of each file which
 ## Functional issues 
 ## Bugs
 * When setting up the ships that you are using, the area you select with your mouse does not click where it is supposed to
+* play button does not work when you are moving the largest ship
 ## Coding standards
 * All methods are PascalCase
 Example: public static void HandleDiscoveryInput();
