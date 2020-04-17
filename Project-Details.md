@@ -61,17 +61,21 @@ Most of the main .vb files provided have a summary at the top of each file which
 * notification for ship location that has been located stays notified even though you have replaced the ship
 * When you destroy a battle ship, it says "you have destroyed the enemies Pattleship"
 ## Coding standards
-* All methods are PascalCase
-<!--- Example: public static void HandleDiscoveryInput();
-
-* All variables, fields, and parameters are camelCase
-Example: Point2d mouse, int row, int col;
-
-* All constants are UPPER_CASE
-Example: const int SCORES_LEFT = 172;
-
 * Give summary for what does the code do in comments and why is it there
---->
+### Naming standards
+This naming convention is adopted from [ktaranov / naming-convention](https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md)
+| Object Name               | Notation   | Length | Plural | Prefix | Suffix | Abbreviation |
+|:--------------------------|:-----------|-------:|:-------|:-------|:-------|:-------------|
+| Class name                | PascalCase |    128 | No     | No     | Yes    | No           |
+| Constructor name          | PascalCase |    128 | No     | No     | Yes    | No           |
+| Method name               | PascalCase |    128 | Yes    | No     | No     | No           |
+| Method arguments          | camelCase  |    128 | Yes    | No     | No     | Yes          |
+| Local variables           | camelCase  |     50 | Yes    | No     | No     | Yes          |
+| Constants name            | PascalCase |     50 | No     | No     | No     | No           |
+| Field name                | camelCase  |     50 | Yes    | No     | No     | Yes          |
+| Properties name           | PascalCase |     50 | Yes    | No     | No     | Yes          |
+| Delegate name             | PascalCase |    128 | No     | No     | Yes    | Yes          |
+| Enum type name            | PascalCase |    128 | Yes    | No     | No     | No           |
 ## Tool to Convert VB.Net to C#
 * We are using Code Converter C# to/from VB.Net. It is a Roslyn based extension that is able to be installed in Visual Studio. It is free and fast, which makes it beneficial for this task.
 
