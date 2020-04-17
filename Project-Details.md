@@ -1,4 +1,3 @@
-# Project Details
 ## File structure
 src
 - DeploymentController.vb - controls the players actions during the deployment phase.
@@ -63,7 +62,7 @@ Most of the main .vb files provided have a summary at the top of each file which
 * When you destroy a battle ship, it says "you have destroyed the enemies Pattleship"
 ## Coding standards
 * All methods are PascalCase
-Example: public static void HandleDiscoveryInput();
+<!--- Example: public static void HandleDiscoveryInput();
 
 * All variables, fields, and parameters are camelCase
 Example: Point2d mouse, int row, int col;
@@ -72,7 +71,7 @@ Example: Point2d mouse, int row, int col;
 Example: const int SCORES_LEFT = 172;
 
 * Give summary for what does the code do in comments and why is it there
-
+--->
 ## Tool to Convert VB.Net to C#
 * We are using Code Converter C# to/from VB.Net. It is a Roslyn based extension that is able to be installed in Visual Studio. It is free and fast, which makes it beneficial for this task.
 
