@@ -59,6 +59,7 @@ Most of the main .vb files provided have a summary at the top of each file which
 * When setting up the ships that you are using, the area you select with your mouse does not click where it is supposed to
 * play button does not work when you are moving the largest ship, this is because it is still moving the ship
 * Ship direction buttons do not work
+* notification for ship location that has been located stays notified even though you have replaced the ship
 ## Coding standards
 * All methods are PascalCase
 Example: public static void HandleDiscoveryInput();
