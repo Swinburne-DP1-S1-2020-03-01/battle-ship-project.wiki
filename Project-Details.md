@@ -76,6 +76,20 @@ This naming convention is adopted from [ktaranov / naming-convention](https://gi
 | Properties name           | PascalCase |     50 | Yes    | No     | No     | Yes          |
 | Delegate name             | PascalCase |    128 | No     | No     | Yes    | Yes          |
 | Enum type name            | PascalCase |    128 | Yes    | No     | No     | No           |
+
+### Layout Conventions
+- Use the default Code Editor settings (smart indenting, four-character indents, tabs saved as spaces).
+- Write only one statement per line.
+- Write only one declaration per line.
+- If continuation lines are not indented automatically, indent them one tab stop (four spaces).
+- Add at least one blank line between method definitions and property definitions.
+- Use parentheses to make clauses in an expression apparent, as shown in the following code.
+```
+if ((val1 > val2) && (val1 > val3))
+{
+    // Take appropriate action.
+}
+```
 ## Tool to Convert VB.Net to C#
 * We are using Code Converter C# to/from VB.Net. It is a Roslyn based extension that is able to be installed in Visual Studio. It is free and fast, which makes it beneficial for this task.
 
