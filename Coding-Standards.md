@@ -1,5 +1,4 @@
-## Coding standards
-* Give summary for what does the code do in comments and why is it there
+<!-- * Give summary for what does the code do in comments and why is it there -->
 ### Naming standards
 This naming convention is adopted from [ktaranov / naming-convention](https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md)
 | Object Name               | Notation   | Length | Plural | Prefix | Suffix | Abbreviation |
