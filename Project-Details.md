@@ -74,5 +74,9 @@ Example: const int SCORES_LEFT = 172;
 
 # Extension Ideas/New Features
 * Adding new functionality to play music when the game is running
-* dyanmically change the music when one player is about to win/lose (for example, when they only have 1 ship left)
+* Dynamically change the music when one player is about to win/lose (for example, when they only have 1 ship left)
 * Add sound effects whenever a ship is destroyed
+* 1 more idea (or 4)
+*
+*
+*
