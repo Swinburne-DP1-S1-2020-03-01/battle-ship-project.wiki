@@ -70,4 +70,83 @@ for (var i = 0; i < 10000; i++)
 ```
 - Do not use implicit typing to determine the type of the loop variable in foreach loops.
 
-The following example uses explicit typing in a foreach statement.
+### Unsigned Data Type
+#### Integer vs Unsigned
+Use int rather than unsigned types.
+
+#### Arrays
+Use the concise syntax when you initialize arrays on the declaration line.
+```
+// Preferred syntax. Note that you cannot use var here instead of string[].
+string[] vowels1 = { "a", "e", "i", "o", "u" };
+
+// If you use explicit instantiation, you can use var.
+var vowels2 = new string[] { "a", "e", "i", "o", "u" };
+
+// If you specify an array size, you must initialize the elements one at a time.
+var vowels3 = new string[5];
+vowels3[0] = "a";
+vowels3[1] = "e";
+// And so on.
+```
+
+- Simplify your code by using the C# using statement. If you have a try-finally statement in which the only code in the finally block is a call to the Dispose method, use a using statement instead.
+
+```
+// This try-finally statement only calls Dispose in the finally block.
+Font font1 = new Font("Arial", 10.0f);
+try
+{
+    byte charset = font1.GdiCharSet;
+}
+finally
+{
+    if (font1 != null)
+    {
+        ((IDisposable)font1).Dispose();
+    }
+}
+
+// You can do the same thing with a using statement.
+using (Font font2 = new Font("Arial", 10.0f))
+{
+    byte charset = font2.GdiCharSet;
+}
+```
+
+#### && and || Operators
+- To avoid exceptions and increase performance by skipping unnecessary comparisons, use && instead of & and || instead of | when you perform comparisons, as shown in the following example.
+
+```
+Console.Write("Enter a dividend: ");
+var dividend = Convert.ToInt32(Console.ReadLine());
+
+Console.Write("Enter a divisor: ");
+var divisor = Convert.ToInt32(Console.ReadLine());
+
+// If the divisor is 0, the second clause in the following condition
+// causes a run-time error. The && operator short circuits when the
+// first expression is false. That is, it does not evaluate the
+// second expression. The & operator evaluates both, and causes 
+// a run-time error when divisor is 0.
+if ((divisor != 0) && (dividend / divisor > 0))
+{
+    Console.WriteLine("Quotient: {0}", dividend / divisor);
+}
+else
+{
+    Console.WriteLine("Attempted division by 0 ends up here.");
+}
+```
+#### New Operator
+- Use the concise form of object instantiation, with implicit typing, as shown in the following declaration.
+```
+ExampleClass instance2 = new ExampleClass();
+```
+
+- Use object initializers to simplify object creation.
+```
+// Object initializer.
+var instance3 = new ExampleClass { Name = "Desktop", ID = 37414, 
+    Location = "Redmond", Age = 2.3 };
+```
