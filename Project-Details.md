@@ -71,4 +71,7 @@ Example: const int SCORES_LEFT = 172;
 ## Tool to Convert VB.Net to C#
 * We are using Code Converter C# to/from VB.Net. It is a Roslyn based extension that is able to be installed in Visual Studio. It is free and fast, which makes it beneficial for this task.
 
+# Extension Ideas
+*
+
 ## New features
