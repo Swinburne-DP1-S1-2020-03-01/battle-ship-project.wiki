@@ -75,7 +75,9 @@ Most of the main .vb files provided have a summary at the top of each file which
 
 * Link to Site: https://www.tangiblesoftwaresolutions.com/product_details/vb-to-csharp-converter.html
 
-4. Code Converter C# to/from VB.Net. It is a Roslyn based extension that is able to be installed in Visual Studio. It is free and fast, which makes it beneficial for this task.
+4. Code Converter C# to/from VB.Net by IC#Code. It is a Roslyn based extension that is able to be installed in Visual Studio. It is free and fast, which makes it beneficial for this task.
+
+* Link to Site: https://codeconverter.icsharpcode.net/ (This is their online website, but it is also available as an extension in Visual Studio)
 
 We decided to use the Code Converter C# to/from VB.Net since it is free and more efficient than the ones that require you to copy and paste the code online.
 
