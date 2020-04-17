@@ -56,9 +56,9 @@ Most of the main .vb files provided have a summary at the top of each file which
 ## Functional issues 
 ## Bugs
 * When setting up the ships that you are using, the area you select with your mouse does not click where it is supposed to
-* play button does not work when you are moving the largest ship, this is because it is still moving the ship
+* Play button does not work when you are moving the largest ship, this is because it is still moving the ship
 * Ship direction buttons do not work
-* notification for ship location that has been located stays notified even though you have replaced the ship
+* Notification for ship location that has been located stays notified even though you have replaced the ship
 * When you destroy a battle ship, it says "you have destroyed the enemies Pattleship"
 
 ## Tool to Convert VB.Net to C#
