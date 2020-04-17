@@ -60,6 +60,7 @@ Most of the main .vb files provided have a summary at the top of each file which
 * play button does not work when you are moving the largest ship, this is because it is still moving the ship
 * Ship direction buttons do not work
 * notification for ship location that has been located stays notified even though you have replaced the ship
+*When you destroy a battle ship, it says "you have destroyed the enemies Pattleship"
 ## Coding standards
 * All methods are PascalCase
 Example: public static void HandleDiscoveryInput();
