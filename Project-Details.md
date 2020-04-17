@@ -62,7 +62,20 @@ Most of the main .vb files provided have a summary at the top of each file which
 * When you destroy a battle ship, it says "you have destroyed the enemies Pattleship"
 
 ## Tool to Convert VB.Net to C#
-* We are using Code Converter C# to/from VB.Net. It is a Roslyn based extension that is able to be installed in Visual Studio. It is free and fast, which makes it beneficial for this task.
+*There are a few tools to convert VB.Net to C#. Here are some of those: 
+1. Telerik Code Converter. It is an online code converter, users can paste the VB.Net code into the site and it will generate a C# code. 
+
+*Link to Site: https://converter.telerik.com/
+
+2. Convert VB.Net to C# from DeveloperFusion. Similar to Telerik Code Converter, it is also an online code converter where users can paste the VB.Net code into the site and it will result in a C# code.
+
+*Link to Site: https://www.developerfusion.com/tools/convert/vb-to-csharp/
+
+3. VB.Net to C# Converter by Tangible Software Solutions. It has a free and paid version. You can insert file to be converted, but the free version only limits the conversion to 100 lines per file. You have to pay $149 a year to get the premium version
+
+4. Code Converter C# to/from VB.Net. It is a Roslyn based extension that is able to be installed in Visual Studio. It is free and fast, which makes it beneficial for this task.
+
+We decided to use the Code Converter C# to/from VB.Net since it is free and more efficient than the ones that require you to copy and paste the code online.
 
 # Extension Ideas/New Features
 * Adding new functionality to play music when the game is running
