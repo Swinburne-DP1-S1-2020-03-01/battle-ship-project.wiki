@@ -73,6 +73,8 @@ Most of the main .vb files provided have a summary at the top of each file which
 
 3. VB.Net to C# Converter by Tangible Software Solutions. It has a free and paid version. You can insert file to be converted, but the free version only limits the conversion to 100 lines per file. You have to pay $149 a year to get the premium version
 
+* Link to Site: https://www.tangiblesoftwaresolutions.com/product_details/vb-to-csharp-converter.html
+
 4. Code Converter C# to/from VB.Net. It is a Roslyn based extension that is able to be installed in Visual Studio. It is free and fast, which makes it beneficial for this task.
 
 We decided to use the Code Converter C# to/from VB.Net since it is free and more efficient than the ones that require you to copy and paste the code online.
