@@ -85,7 +85,7 @@ We decided to use the Code Converter C# to/from VB.Net since it is free and more
 * Adding new functionality to play music when the game is running
 * Dynamically change the music when one player is about to win/lose (for example, when they only have 1 ship left)
 * Add sound effects whenever a ship is destroyed
-* 1 more idea (or 4)
-*
-*
-*
+* Add more colours to denote the difference between ships/players/viewpoints
+* Display the current time in game
+* More ships of different sizes
+* Larger/smaller grid
